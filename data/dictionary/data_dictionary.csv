@@ -1,0 +1,21 @@
+column,description
+month,Monthly period in YYYY-MM format.
+year,Fiscal year.
+business_line,Retail business line.
+region,Operating region in Vietnam.
+revenue_actual,Actual monthly sales revenue in VND.
+revenue_budget,Budgeted monthly sales revenue in VND.
+cogs_actual,Actual cost of goods sold in VND.
+cogs_budget,Budgeted cost of goods sold in VND.
+gross_profit_actual,Actual revenue less actual COGS.
+gross_profit_budget,Budget revenue less budget COGS.
+opex_actual,Actual operating expenses in VND.
+opex_budget,Budgeted operating expenses in VND.
+ebitda_actual,Actual gross profit less actual OPEX.
+ebitda_budget,Budget gross profit less budget OPEX.
+inventory,Month-end inventory balance proxy in VND.
+accounts_receivable,Month-end accounts receivable proxy in VND.
+accounts_payable,Month-end accounts payable proxy in VND.
+operating_cash_flow,Operating cash flow proxy after working capital drag.
+capex,Capital expenditure proxy in VND.
+free_cash_flow,Operating cash flow less capex.
